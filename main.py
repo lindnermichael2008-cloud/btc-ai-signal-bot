@@ -8,7 +8,7 @@ import urllib.error
 # Einstellungen
 SYMBOL = "BTCUSDT"
 INTERVAL = "4h"
-MODEL = "claude-haiku-5-5"
+MODEL = "claude-haiku-4-5-20251001"
 
 TELEGRAM_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 TELEGRAM_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
